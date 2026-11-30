@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2026-11-30T01:53:40+00:00",
+   "escenas": [
+    {
+     "idea": "Toda la humanidad cabría de pie en Londres: lo que se siente como sobrepoblación en la CDMX es densidad.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "croac. dice Gibrán que todos cabemos en Londres",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿todos? ¿los más de ocho mil millones?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "paraditos, como en hora pico. y sobra para parques"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo no puedo ir tan apretada. necesito aire. y piso."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y por qué en la CDMX sientes que ya no cabe nadie?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "porque están amontonados. el país tiene mucho cerro."
+      },
+      {
+       "quien": "rana",
+       "dice": "explícale eso al codo que traigo en el cachete",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "Comida no falta: se tira muchísima mientras hay gente con hambre; el problema es el reparto.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "un tercio de la comida del mundo acaba en la basura"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y nadie me avisó? ¡ahí viven mis moscas!",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y hay gente que pasa días enteros sin comer"
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. eso ya no me da risa."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "según Gibrán, «lo que falta es repartirla»"
+      },
+      {
+       "quien": "rana",
+       "dice": "va, empiezo yo. te toca media mosca."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "qué generosa. soy de puras hojas.",
+       "gesto": "voltea"
+      }
+     ]
+    },
+    {
+     "idea": "En la CDMX ya nacen muy pocos niños: el metro sigue lleno y en el futuro habrá menos gente para cuidar a los mayores.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "en la CDMX nacen poquitos. ¿ya hay lugar en el metro?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no. sigue igual de lleno."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿entonces qué cambia, croac?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "que luego hay más abuelos y menos manos para cuidarlos"
+      },
+      {
+       "quien": "rana",
+       "dice": "oye... ¿y a ti quién te va a cuidar de viejita?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo había pensado que tú."
+      },
+      {
+       "quien": "rana",
+       "dice": "va. pero la sopa te la subo a brincos.",
+       "gesto": "salta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -228,119 +345,6 @@
       {
        "quien": "rana",
        "dice": "arrímate, jirafa. hoy te cuido yo el fuego"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-11-26T13:38:39+00:00",
-   "escenas": [
-    {
-     "idea": "Comprar un poema de madrugada no por necesitarlo, sino porque alguien necesita que lo necesiten.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán a veces compra poemas a las 4 de la mañana."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. ¿a esa hora no convienen más unos tacos?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no es que le urja el poema."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es que a alguien le urge que se lo pidan."
-      },
-      {
-       "quien": "rana",
-       "dice": "oye... ¿y si me cuentas uno tuyo?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿lo necesitas?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "necesito que me lo cuentes tú."
-      }
-     ]
-    },
-    {
-     "idea": "Buscar en la red de contactos a quién pedirle refugio sin sentir que se molesta.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "si se cae la página, ¿a quién le pides posada?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "primero veo a quién he molestado menos."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y yo en qué lugar de esa lista voy?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a la mitad. te dejé en visto el martes."
-      },
-      {
-       "quien": "rana",
-       "dice": "¡a la mitad! qué descaro.",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "mi hoja es chica, pero si te haces bolita cabes."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿con todo y cuello?",
-       "gesto": "asombro"
-      }
-     ]
-    },
-    {
-     "idea": "En medio de la incertidumbre aparece algo bonito que pega como golpe: una luz, un café, un amigo.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "el texto habla de «un golpe, pero bonito»."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿como una mosca que se estrella solita en tu boca?",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "como ver una luz cuando no sabes dónde dormir."
-      },
-      {
-       "quien": "rana",
-       "dice": "o un café. o toparte a una amiga."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿como ahorita que te encontré caminando?"
-      },
-      {
-       "quien": "rana",
-       "dice": "ay, no avises. me pegaste bonito.",
-       "gesto": "voltea"
       }
      ]
     }
