@@ -3,6 +3,121 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Jaula",
+    "url": "https://narbigcito.substack.com/p/jaula-6fc"
+   },
+   "generado": "2026-12-01T13:33:52+00:00",
+   "escenas": [
+    {
+     "idea": "El amor como jaula frente a un amor con la puerta abierta para entrar y salir.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "mira, guardé una mosca en un frasco",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿te la vas a comer?"
+      },
+      {
+       "quien": "rana",
+       "dice": "no, a esta la quiero. croac"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán a eso le diría jaula"
+      },
+      {
+       "quien": "rana",
+       "dice": "¡tiene agujeritos! respira perfecto",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "él pide «la puerta abierta». también para salir"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y si abro y se va?",
+       "gesto": "asombro"
+      }
+     ]
+    },
+    {
+     "idea": "Reglas de una relación que se crean entre ambos desde el principio y cambian cuando ambos cambian.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "hay que ponerle reglas a nuestra amistad"
+      },
+      {
+       "quien": "rana",
+       "dice": "va. regla uno: todas las moscas son mías",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "las reglas se crean entre las dos"
+      },
+      {
+       "quien": "rana",
+       "dice": "uf. a ver, ¿tú qué quieres?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "que no me subas a nada alto"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y si un día se te quita el vértigo?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "la cambiamos. también entre las dos"
+      }
+     ]
+    },
+    {
+     "idea": "El miedo que pasa de abuelos a hijos y nietos como única forma aprendida de amar.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "me quedé pensando en su mamá"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo también. arrímate al fuego"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "quizá en esa casa todos amaban con miedo"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿eso se hereda? ¿como mi cuello?"
+      },
+      {
+       "quien": "rana",
+       "dice": "el cuello no se discute. lo otro él lo está mirando"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo me asusto por todo. no quiero pegártelo"
+      },
+      {
+       "quien": "rana",
+       "dice": "asústate tantito. aquí sigo, y puedo croar bajito"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
     "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
    },
@@ -224,122 +339,6 @@
        "quien": "rana",
        "dice": "va. pero la sopa te la subo a brincos.",
        "gesto": "salta"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Teorías dormidas",
-    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
-   },
-   "generado": "2026-11-28T13:34:25+00:00",
-   "escenas": [
-    {
-     "idea": "Hay teorías que ya existen y pasaron décadas guardadas, como las de la IA, esperando que alguien las despierte.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "gibrán dice que hay teorías dormidas. croac."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces hablemos bajito."
-      },
-      {
-       "quien": "rana",
-       "dice": "¡no! ¡la idea es despertarlas!",
-       "gesto": "salta"
-      },
-      {
-       "quien": "rana",
-       "dice": "lo de la IA pasó décadas «guardadas en un cajón».",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo con una siesta de una hora despierto de malas."
-      },
-      {
-       "quien": "rana",
-       "dice": "pues a la teoría le llevas café. o moscas.",
-       "gesto": "rie"
-      }
-     ]
-    },
-    {
-     "idea": "Mucha gente está amontonada haciendo lo mismo mientras hay problemas simples abandonados.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "¿a dónde vas tan derechita?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a donde van todos. se ve seguro."
-      },
-      {
-       "quien": "rana",
-       "dice": "una vez vi doce ranas tras la misma mosca."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y las demás moscas?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "abandonadas. me las comí yo solita.",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "hay un pixel chueco allá abajo. nadie lo pela.",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "¡ahí está tu problema olvidado! ¡córrele!",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Las piezas chiquitas pueden desencadenar algo grande, bueno o malo, y no saberlo es el chiste y el riesgo.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "me quedé pensando en las piezas chiquitas."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "pueden liberar «a un país o a un demonio»."
-      },
-      {
-       "quien": "rana",
-       "dice": "oye, yo soy una pieza chiquita.",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "por eso te estoy mirando así."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y si mejor no movemos nada?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "me da vértigo. pero quiero saber qué pasa."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. empieza tú, yo te echo porras.",
-       "gesto": "rie"
       }
      ]
     }
