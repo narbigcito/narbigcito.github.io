@@ -3,6 +3,122 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Teorías dormidas",
+    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
+   },
+   "generado": "2026-12-02T13:37:47+00:00",
+   "escenas": [
+    {
+     "idea": "Muchas teorías llevan décadas guardadas en un cajón esperando que alguien las despierte.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "croac. encontré una mosca al fondo del cajón",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y cuánto tiempo llevaba ahí?"
+      },
+      {
+       "quien": "rana",
+       "dice": "años, creo. sigue buena, huele a futuro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "con las teorías de la IA pasó parecido"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿también las guardaron con moscas?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "las guardaron décadas. nadie tenía con qué correrlas"
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces yo abro cajones por deporte. soy científica"
+      }
+     ]
+    },
+    {
+     "idea": "Mucha gente se amontona en las mismas cosas mientras hay problemas simples abandonados.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "vi a todas las ranas en el mismo charco"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿todas?"
+      },
+      {
+       "quien": "rana",
+       "dice": "todas. peleando por la misma mosca",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que la gente se amontona así"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y qué hay en el charco de al lado?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "problemas simples que nadie ha ido a ver"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿habrá moscas? es para un amigo",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "Atreverse a intentar algo grande da miedo porque no sabes qué sale, y ese es el riesgo.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "me da miedo intentar algo grande"
+      },
+      {
+       "quien": "rana",
+       "dice": "te mareas hasta en un escalón"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es que lo grande siempre queda arriba"
+      },
+      {
+       "quien": "rana",
+       "dice": "gibrán dice que no se sabe. «Ese es el chiste»"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y también el riesgo. esa parte me asusta",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo me aviento y a veces caigo en lodo"
+      },
+      {
+       "quien": "rana",
+       "dice": "tú tiembla, pero yo te agarro la pata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Jaula",
     "url": "https://narbigcito.substack.com/p/jaula-6fc"
    },
@@ -222,123 +338,6 @@
        "quien": "jirafa",
        "dice": "te duró poquísimo el olvido.",
        "gesto": "rie"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "No tener hijos no salvará al mundo",
-    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
-   },
-   "generado": "2026-11-30T01:53:40+00:00",
-   "escenas": [
-    {
-     "idea": "Toda la humanidad cabría de pie en Londres: lo que se siente como sobrepoblación en la CDMX es densidad.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "croac. dice Gibrán que todos cabemos en Londres",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿todos? ¿los más de ocho mil millones?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "paraditos, como en hora pico. y sobra para parques"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo no puedo ir tan apretada. necesito aire. y piso."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y por qué en la CDMX sientes que ya no cabe nadie?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "porque están amontonados. el país tiene mucho cerro."
-      },
-      {
-       "quien": "rana",
-       "dice": "explícale eso al codo que traigo en el cachete",
-       "gesto": "rie"
-      }
-     ]
-    },
-    {
-     "idea": "Comida no falta: se tira muchísima mientras hay gente con hambre; el problema es el reparto.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "un tercio de la comida del mundo acaba en la basura"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y nadie me avisó? ¡ahí viven mis moscas!",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y hay gente que pasa días enteros sin comer"
-      },
-      {
-       "quien": "rana",
-       "dice": "ah. eso ya no me da risa."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "según Gibrán, «lo que falta es repartirla»"
-      },
-      {
-       "quien": "rana",
-       "dice": "va, empiezo yo. te toca media mosca."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "qué generosa. soy de puras hojas.",
-       "gesto": "voltea"
-      }
-     ]
-    },
-    {
-     "idea": "En la CDMX ya nacen muy pocos niños: el metro sigue lleno y en el futuro habrá menos gente para cuidar a los mayores.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "en la CDMX nacen poquitos. ¿ya hay lugar en el metro?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no. sigue igual de lleno."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿entonces qué cambia, croac?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "que luego hay más abuelos y menos manos para cuidarlos"
-      },
-      {
-       "quien": "rana",
-       "dice": "oye... ¿y a ti quién te va a cuidar de viejita?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo había pensado que tú."
-      },
-      {
-       "quien": "rana",
-       "dice": "va. pero la sopa te la subo a brincos.",
-       "gesto": "salta"
       }
      ]
     }
