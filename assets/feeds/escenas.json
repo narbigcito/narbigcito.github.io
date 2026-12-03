@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2026-12-03T13:32:19+00:00",
+   "escenas": [
+    {
+     "idea": "Los más de 8 mil millones cabríamos parados en Londres: el espacio no es el problema.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "oye, cabemos todos en Londres. los 8 mil millones",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿todos parados? ya me dio claustrofobia",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "seis por metro cuadrado, como el metro en hora pico"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo ocuparía como tres personas. por el cuello"
+      },
+      {
+       "quien": "rana",
+       "dice": "pagas triple. y todavía sobra para un par de parques",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿entonces no es que no quepamos?"
+      },
+      {
+       "quien": "rana",
+       "dice": "en la CDMX sí, croac. pero eso ya es otro cuento"
+      }
+     ]
+    },
+    {
+     "idea": "Tres cuartas partes de la tierra agrícola son para ganado y dan menos de una quinta parte de las calorías.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "el 77% de la tierra agrícola es para el ganado"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y cuántas calorías nos da todo eso?"
+      },
+      {
+       "quien": "rana",
+       "dice": "el 18%. malísimo negocio, croac"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo solo como hojas. soy eficiente, creo"
+      },
+      {
+       "quien": "rana",
+       "dice": "tú necesitas un árbol entero para el desayuno",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y tú cuánta tierra usas?",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "cero. una mosca y soy feliz. cero hectáreas"
+      }
+     ]
+    },
+    {
+     "idea": "La CDMX ya tiene la natalidad más baja del país y el metro sigue igual de lleno.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "en la CDMX hay 0.8 hijos por mujer"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y el metro ya va vacío?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "igual de lleno. la ciudad sigue siendo cara"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea que nadie le echó gasolina y el incendio sigue",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "dicen que muchos no tienen hijos porque no les alcanza"
+      },
+      {
+       "quien": "rana",
+       "dice": "ay. y yo haciendo chistes de gasolina junto a la fogata"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no pasa nada. acércate al fuego"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -227,117 +344,6 @@
       {
        "quien": "rana",
        "dice": "asústate tantito. aquí sigo, y puedo croar bajito"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-11-30T13:34:14+00:00",
-   "escenas": [
-    {
-     "idea": "Nadie necesita un poema de madrugada, pero quien lo hace necesita que lo necesiten.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "croac. ¿quién ocupa un poema a las 4 de la mañana?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "nadie. pero a veces él compra uno."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿para qué? ¿se come?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "para quien lo vende. necesita que lo necesiten."
-      },
-      {
-       "quien": "rana",
-       "dice": "ah... yo he necesitado eso."
-      },
-      {
-       "quien": "rana",
-       "dice": "oye, ¿tú necesitas un chiste mío?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "urgentemente. aunque sea malo."
-      }
-     ]
-    },
-    {
-     "idea": "Repasar la red de contactos buscando a quién no hemos molestado o ghosteado tanto para pedir refugio.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "si hoy no tienes dónde dormir, ¿a quién le escribes?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "espera. reviso a quién no he molestado tanto."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "al pato lo dejé en visto hace tres rediseños."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y yo? ¿ni salgo en tu lista?",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a ti te molesto diario. me daba pena."
-      },
-      {
-       "quien": "rana",
-       "dice": "mensa. diario también te abro. croac."
-      }
-     ]
-    },
-    {
-     "idea": "Los 700 pesos que había fingido olvidar que tenía, guardados justo para una noche sin a dónde ir.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "él tenía 700 pesos que «había fingido olvidar»."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "para una noche sin a dónde ir. muy sensato."
-      },
-      {
-       "quien": "rana",
-       "dice": "yo igual. tengo una mosca de emergencia."
-      },
-      {
-       "quien": "rana",
-       "dice": "finjo que no está detrás del menú."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "ya me dijiste dónde. y te oyó el del cursor."
-      },
-      {
-       "quien": "rana",
-       "dice": "¡emergencia! me la tengo que comer ya.",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "te duró poquísimo el olvido.",
-       "gesto": "rie"
       }
      ]
     }
