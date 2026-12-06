@@ -3,6 +3,118 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Jaula",
+    "url": "https://narbigcito.substack.com/p/jaula-6fc"
+   },
+   "generado": "2026-12-06T13:38:40+00:00",
+   "escenas": [
+    {
+     "idea": "El amor como espacio con la puerta abierta, para entrar y para salir, en vez de jaula.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán quiere un amor con la puerta abierta"
+      },
+      {
+       "quien": "rana",
+       "dice": "mi charco no tiene puerta y nadie se queja",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "una puerta abierta me da vértigo. ¿y si se van?"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y si se quedan porque quieren?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "eso da todavía más miedo",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "por eso inventaron las jaulas. son más fáciles"
+      }
+     ]
+    },
+    {
+     "idea": "El miedo que se vuelve promesa: aceptas lo que sea para no quedarte solo.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "el del cursor lleva una hora deslizando perfiles"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán escribe de eso. kilómetros de scroll"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo hago igual con las moscas. nomás miro",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y te comes alguna?"
+      },
+      {
+       "quien": "rana",
+       "dice": "me hacen un interrogatorio y se me quita el hambre",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "dice que el miedo se vuelve promesa"
+      },
+      {
+       "quien": "rana",
+       "dice": "«si me quedo, no me quedo sola». ¿esa?"
+      }
+     ]
+    },
+    {
+     "idea": "El miedo heredado: abuelos y madre amaban desde el miedo, y el perdón a la mamá.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "al final le pide perdón a su mamá"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac... qué bajito se pone el fuego aquí"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "piensa que sus abuelos solo sabían amar con miedo"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea que el miedo se hereda como los ojos"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "o como el cuello. el mío es de mi abuela",
+       "gesto": "rie"
+      },
+      {
+       "quien": "rana",
+       "dice": "termina con «no quiero que tengas miedo nunca más»"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "arrímate al fuego. aquí no hay jaula"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
     "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
    },
@@ -231,122 +343,6 @@
       {
        "quien": "jirafa",
        "dice": "no pasa nada. acércate al fuego"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Teorías dormidas",
-    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
-   },
-   "generado": "2026-12-02T13:37:47+00:00",
-   "escenas": [
-    {
-     "idea": "Muchas teorías llevan décadas guardadas en un cajón esperando que alguien las despierte.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "croac. encontré una mosca al fondo del cajón",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y cuánto tiempo llevaba ahí?"
-      },
-      {
-       "quien": "rana",
-       "dice": "años, creo. sigue buena, huele a futuro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "con las teorías de la IA pasó parecido"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿también las guardaron con moscas?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "las guardaron décadas. nadie tenía con qué correrlas"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces yo abro cajones por deporte. soy científica"
-      }
-     ]
-    },
-    {
-     "idea": "Mucha gente se amontona en las mismas cosas mientras hay problemas simples abandonados.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "vi a todas las ranas en el mismo charco"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿todas?"
-      },
-      {
-       "quien": "rana",
-       "dice": "todas. peleando por la misma mosca",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que la gente se amontona así"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y qué hay en el charco de al lado?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "problemas simples que nadie ha ido a ver"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿habrá moscas? es para un amigo",
-       "gesto": "rie"
-      }
-     ]
-    },
-    {
-     "idea": "Atreverse a intentar algo grande da miedo porque no sabes qué sale, y ese es el riesgo.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "me da miedo intentar algo grande"
-      },
-      {
-       "quien": "rana",
-       "dice": "te mareas hasta en un escalón"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es que lo grande siempre queda arriba"
-      },
-      {
-       "quien": "rana",
-       "dice": "gibrán dice que no se sabe. «Ese es el chiste»"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y también el riesgo. esa parte me asusta",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo me aviento y a veces caigo en lodo"
-      },
-      {
-       "quien": "rana",
-       "dice": "tú tiembla, pero yo te agarro la pata"
       }
      ]
     }
