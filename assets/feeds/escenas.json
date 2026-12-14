@@ -3,6 +3,122 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Teorías dormidas",
+    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
+   },
+   "generado": "2026-12-14T13:38:59+00:00",
+   "escenas": [
+    {
+     "idea": "Hay teorías e ideas buenas dormidas en un cajón, como los primeros algoritmos de IA de los años cuarenta, esperando a que alguien las despierte.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "dice Gibrán que hay teorías durmiendo en un cajón"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "sí. los algoritmos de la IA llevaban décadas ahí"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿décadas? yo no aguanto un día sin moscas",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "nadie quería arriesgarse con ellas"
+      },
+      {
+       "quien": "rana",
+       "dice": "pobres ideas. sin nadie que las sacara a pasear"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "alguien tuvo que ir a despertarlas"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ojalá no despierten de malas",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "Mucha gente hace lo mismo y amontonada, mientras hay problemas simples e importantes abandonados.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "hay cuatro jirafas comiendo del mismo árbol"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es el árbol bueno. el más alto"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y el arbusto de abajo? nadie lo toca"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es que agacharse no luce"
+      },
+      {
+       "quien": "rana",
+       "dice": "gibrán dice «todos amontonados en las mismas cosas»"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y los problemas simples ahí, olvidados",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "como moscas en una sola lámpara. croac",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "Atreverse y buscar los activadores pequeños que desencadenan algo grande, con el riesgo de no saber qué se despierta.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "atreverse suena bien, pero yo me mareo de pensarlo"
+      },
+      {
+       "quien": "rana",
+       "dice": "es que piensas en la altura, no en la mosca"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "habla de «liberar a un país o a un demonio»"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿a un demonio? ¿y si me toca el demonio?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no sabemos. dice que ese es el chiste"
+      },
+      {
+       "quien": "rana",
+       "dice": "qué mal chiste. croac"
+      },
+      {
+       "quien": "rana",
+       "dice": "pero si subes, yo te agarro la pata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Jaula",
     "url": "https://narbigcito.substack.com/p/jaula-6fc"
    },
@@ -226,123 +342,6 @@
       {
        "quien": "rana",
        "dice": "la mosca no contesta. tú sí. entonces cuenta tú."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "No tener hijos no salvará al mundo",
-    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
-   },
-   "generado": "2026-12-03T13:32:19+00:00",
-   "escenas": [
-    {
-     "idea": "Los más de 8 mil millones cabríamos parados en Londres: el espacio no es el problema.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "oye, cabemos todos en Londres. los 8 mil millones",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿todos parados? ya me dio claustrofobia",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "seis por metro cuadrado, como el metro en hora pico"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo ocuparía como tres personas. por el cuello"
-      },
-      {
-       "quien": "rana",
-       "dice": "pagas triple. y todavía sobra para un par de parques",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿entonces no es que no quepamos?"
-      },
-      {
-       "quien": "rana",
-       "dice": "en la CDMX sí, croac. pero eso ya es otro cuento"
-      }
-     ]
-    },
-    {
-     "idea": "Tres cuartas partes de la tierra agrícola son para ganado y dan menos de una quinta parte de las calorías.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "el 77% de la tierra agrícola es para el ganado"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y cuántas calorías nos da todo eso?"
-      },
-      {
-       "quien": "rana",
-       "dice": "el 18%. malísimo negocio, croac"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo solo como hojas. soy eficiente, creo"
-      },
-      {
-       "quien": "rana",
-       "dice": "tú necesitas un árbol entero para el desayuno",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y tú cuánta tierra usas?",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "cero. una mosca y soy feliz. cero hectáreas"
-      }
-     ]
-    },
-    {
-     "idea": "La CDMX ya tiene la natalidad más baja del país y el metro sigue igual de lleno.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "en la CDMX hay 0.8 hijos por mujer"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y el metro ya va vacío?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "igual de lleno. la ciudad sigue siendo cara"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea que nadie le echó gasolina y el incendio sigue",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "dicen que muchos no tienen hijos porque no les alcanza"
-      },
-      {
-       "quien": "rana",
-       "dice": "ay. y yo haciendo chistes de gasolina junto a la fogata"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no pasa nada. acércate al fuego"
       }
      ]
     }
