@@ -3,6 +3,125 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2026-12-15T13:35:03+00:00",
+   "escenas": [
+    {
+     "idea": "Comida sí hay: una tercera parte se tira y lo que falta es repartirla, no que haya menos gente.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "croac. ya no me cabe esta última mosca"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y por qué pediste tres platos?"
+      },
+      {
+       "quien": "rana",
+       "dice": "los ojos pidieron. el estómago no opinó",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que se tira una tercera parte",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿mis moscas sobrantes son problema mundial?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "las tuyas no. pero comida sí hay de sobra"
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces no falta comida, falta pasar el plato",
+       "gesto": "salta"
+      }
+     ]
+    },
+    {
+     "idea": "Cabríamos todos en Londres: no es sobrepoblación sino densidad, todos amontonados en el mismo lugar.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "dice que cabríamos todos en Londres",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿parados y sin respirar?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "seis personas por metro cuadrado"
+      },
+      {
+       "quien": "rana",
+       "dice": "como el metro en hora pico. croac, no gracias"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "desde aquí arriba todo se ve vacío. mejor no miro",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "es que todos están en el mismo charco"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "se llama densidad. en Baja California Sur sobra lugar"
+      }
+     ]
+    },
+    {
+     "idea": "La CDMX ya tiene muy pocos hijos y sigue apretada y cara; mucha gente no tiene hijos porque no le alcanza.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "en la CDMX casi no nacen bebés y el metro sigue lleno"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿no que sin tanta gente todo mejoraba?",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "0.8 hijos por mujer. y la renta sigue carísima"
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. entonces no es que salven el planeta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "muchas simplemente no pueden pagarlo"
+      },
+      {
+       "quien": "rana",
+       "dice": "qué feo. yo creí que era elección de todas"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "de algunas sí. y eso también está bien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -224,124 +343,6 @@
       {
        "quien": "jirafa",
        "dice": "arrímate al fuego. aquí no hay jaula"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-12-04T13:36:45+00:00",
-   "escenas": [
-    {
-     "idea": "Gibrán vio Madoka Mágica dos veces, una sobrio y otra no, y advierte que no se vea en 4D.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "¿supiste que gibrán vio una peli dos veces?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "la primera sobrio. la segunda, no."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. la segunda es la que cuenta.",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "dice que en 4D no la recomienda."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y eso qué es?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "la silla se mueve. y te salpican.",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿te salpican? yo pago doble.",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Nadie necesita un poema a las 4 de la madrugada, pero sí necesitamos que necesiten uno nuestro.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que nadie necesita un poema a las 4."
-      },
-      {
-       "quien": "rana",
-       "dice": "yo a las 4 necesito una mosca."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "pero sí necesitamos «que necesiten un poema nuestro»."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿o sea que escribes para que te pidan?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "para que alguien te necesite. es distinto."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac... a veces croo de noche a ver si contestan.",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y contestan?"
-      }
-     ]
-    },
-    {
-     "idea": "Rascar entre la red de contactos para ver qué amigo aún te soporta, y agradecer a quienes son refugio.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "dice que busca al amigo menos molestado.",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "o al que no has ghosteado lo suficiente."
-      },
-      {
-       "quien": "rana",
-       "dice": "qué ciencia tan exacta, croac."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a mí me daría pena escribirle a alguien.",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "mi lista eres tú y una mosca."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿la mosca cuenta?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "la mosca no contesta. tú sí. entonces cuenta tú."
       }
      ]
     }
