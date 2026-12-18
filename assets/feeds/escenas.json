@@ -3,6 +3,122 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
+    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
+   },
+   "generado": "2026-12-18T05:06:38+00:00",
+   "escenas": [
+    {
+     "idea": "Nadie necesita un poema de madrugada, pero sí necesitamos que necesiten el nuestro.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "oye, ¿alguien necesita un poema a las 4 de la mañana?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "nadie. pero sí necesitamos que lo necesiten"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. suena a trabalenguas con hambre",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es que uno quiere servirle a alguien, aunque sea una vez"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo sirvo: me como las moscas de todos"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "eso también es cuidar. a tu manera"
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces te compro uno. no lo necesito, pero tú sí"
+      }
+     ]
+    },
+    {
+     "idea": "Ver Madoka Mágica dos veces, sobrio y no, y salir sin volver del todo en sí.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán vio Madoka Mágica dos veces. una sobrio y otra no"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y cuál estuvo mejor? ¡dime que la segunda!",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "dice que no la veas en 4D"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿por qué? ¿la silla se mueve? ¿te caen moscas?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo con mi vértigo me bajaría en la primera escena"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. tú te bajas hasta de un taburete"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y él salió y no terminó de volver en sí"
+      }
+     ]
+    },
+    {
+     "idea": "Rascar la red de contactos para ver qué amigo aún te recibe, y los amigos como refugio.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "¿a quién le escribirías si no tuvieras a dónde ir?"
+      },
+      {
+       "quien": "rana",
+       "dice": "a ver cuál amigo no he molestado tanto"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "así lo cuenta él. buscando quién aún lo soporta"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo tengo a una jirafa. alta, miedosa, pero ahí está"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿me estás diciendo que soy tu refugio?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "te estoy diciendo que tienes un cuarto libre. croac",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es una página web. no hay cuartos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "No tener hijos no salvará al mundo",
     "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
    },
@@ -231,118 +347,6 @@
       {
        "quien": "rana",
        "dice": "pero si subes, yo te agarro la pata"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Jaula",
-    "url": "https://narbigcito.substack.com/p/jaula-6fc"
-   },
-   "generado": "2026-12-06T13:38:40+00:00",
-   "escenas": [
-    {
-     "idea": "El amor como espacio con la puerta abierta, para entrar y para salir, en vez de jaula.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán quiere un amor con la puerta abierta"
-      },
-      {
-       "quien": "rana",
-       "dice": "mi charco no tiene puerta y nadie se queja",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "una puerta abierta me da vértigo. ¿y si se van?"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. ¿y si se quedan porque quieren?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "eso da todavía más miedo",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "por eso inventaron las jaulas. son más fáciles"
-      }
-     ]
-    },
-    {
-     "idea": "El miedo que se vuelve promesa: aceptas lo que sea para no quedarte solo.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "el del cursor lleva una hora deslizando perfiles"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán escribe de eso. kilómetros de scroll"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo hago igual con las moscas. nomás miro",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y te comes alguna?"
-      },
-      {
-       "quien": "rana",
-       "dice": "me hacen un interrogatorio y se me quita el hambre",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "dice que el miedo se vuelve promesa"
-      },
-      {
-       "quien": "rana",
-       "dice": "«si me quedo, no me quedo sola». ¿esa?"
-      }
-     ]
-    },
-    {
-     "idea": "El miedo heredado: abuelos y madre amaban desde el miedo, y el perdón a la mamá.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "al final le pide perdón a su mamá"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac... qué bajito se pone el fuego aquí"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "piensa que sus abuelos solo sabían amar con miedo"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea que el miedo se hereda como los ojos"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "o como el cuello. el mío es de mi abuela",
-       "gesto": "rie"
-      },
-      {
-       "quien": "rana",
-       "dice": "termina con «no quiero que tengas miedo nunca más»"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "arrímate al fuego. aquí no hay jaula"
       }
      ]
     }
