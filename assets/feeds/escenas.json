@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Teorías dormidas",
+    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
+   },
+   "generado": "2026-12-19T13:38:43+00:00",
+   "escenas": [
+    {
+     "idea": "Las teorías buenas pueden pasar décadas guardadas en un cajón esperando que alguien las despierte.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "leí que hay teorías dormidas en un cajón"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿dormidas? ¿como yo en la tarde?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no. ideas buenas que nadie usó. por décadas"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. qué desperdicio. es como una mosca sin comer",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "los primeros algoritmos de IA son de los cuarenta",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces alguien tuvo que ir a despertarlas"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "con cuidado. no sabes de qué humor despierten",
+       "gesto": "voltea"
+      }
+     ]
+    },
+    {
+     "idea": "Mucha gente se amontona en lo mismo mientras hay problemas simples abandonados.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "mira, todas las moscas están en la misma lámpara",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y la lámpara de allá está vacía"
+      },
+      {
+       "quien": "rana",
+       "dice": "porque ahí no hay nadie. da miedo"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que todos hacen «lo mismo, amontonados»",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y qué hacemos? ¿me voy sola a la lámpara fea?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "podríamos ir las dos. yo alumbro desde arriba"
+      }
+     ]
+    },
+    {
+     "idea": "Quizá no nos toca resolver el gran problema, sino retomar el trabajo de alguien que no pudo terminarlo.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "¿y si alguien ya hizo casi todo y no pudo terminar?"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿como cuando me dejas la mitad de la mosca?",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no. por su época, por lo que le tocó"
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. entonces uno agarra lo que quedó"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y lo termina. a lo mejor sí podemos nosotras",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. qué responsabilidad. yo ni termino mi sopa",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "empieza por la sopa. luego vemos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Jaula",
     "url": "https://narbigcito.substack.com/p/jaula-6fc"
    },
@@ -232,125 +349,6 @@
       {
        "quien": "jirafa",
        "dice": "es una página web. no hay cuartos"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "No tener hijos no salvará al mundo",
-    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
-   },
-   "generado": "2026-12-15T13:35:03+00:00",
-   "escenas": [
-    {
-     "idea": "Comida sí hay: una tercera parte se tira y lo que falta es repartirla, no que haya menos gente.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "croac. ya no me cabe esta última mosca"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y por qué pediste tres platos?"
-      },
-      {
-       "quien": "rana",
-       "dice": "los ojos pidieron. el estómago no opinó",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que se tira una tercera parte",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿mis moscas sobrantes son problema mundial?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "las tuyas no. pero comida sí hay de sobra"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces no falta comida, falta pasar el plato",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Cabríamos todos en Londres: no es sobrepoblación sino densidad, todos amontonados en el mismo lugar.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "dice que cabríamos todos en Londres",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿parados y sin respirar?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "seis personas por metro cuadrado"
-      },
-      {
-       "quien": "rana",
-       "dice": "como el metro en hora pico. croac, no gracias"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "desde aquí arriba todo se ve vacío. mejor no miro",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "es que todos están en el mismo charco"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "se llama densidad. en Baja California Sur sobra lugar"
-      }
-     ]
-    },
-    {
-     "idea": "La CDMX ya tiene muy pocos hijos y sigue apretada y cara; mucha gente no tiene hijos porque no le alcanza.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "en la CDMX casi no nacen bebés y el metro sigue lleno"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿no que sin tanta gente todo mejoraba?",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "0.8 hijos por mujer. y la renta sigue carísima"
-      },
-      {
-       "quien": "rana",
-       "dice": "ah. entonces no es que salven el planeta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "muchas simplemente no pueden pagarlo"
-      },
-      {
-       "quien": "rana",
-       "dice": "qué feo. yo creí que era elección de todas"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "de algunas sí. y eso también está bien"
       }
      ]
     }
