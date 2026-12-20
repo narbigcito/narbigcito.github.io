@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2026-12-20T13:34:50+00:00",
+   "escenas": [
+    {
+     "idea": "Los más de 8 mil millones de personas cabríamos de pie en un área como Londres: no falta espacio.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "oye, dicen que todos cabemos en Londres",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿todos? ¿los 8 mil millones?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "parados y apretaditos, como en el metro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "qué vértigo. yo los vería a todos desde arriba"
+      },
+      {
+       "quien": "rana",
+       "dice": "tú ves cabezas. yo veo puras rodillas, croac",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "entonces no es que falte lugar"
+      },
+      {
+       "quien": "rana",
+       "dice": "sobraría para un par de parques. y moscas"
+      }
+     ]
+    },
+    {
+     "idea": "La comida no falta, falta repartirla: se tira un tercio y el 1% más rico tiene 64 veces lo que necesita.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "una tercera parte de la comida va a la basura"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿una tercera parte?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo jamás tiro una mosca. ni la medio aplastada"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice: «lo que falta es repartirla»"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea que hay moscas para todas y las acapara una"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "una tiene 64 veces las que necesita"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ya me cae mal esa rana",
+       "gesto": "voltea"
+      }
+     ]
+    },
+    {
+     "idea": "La CDMX ya tiene fecundidad bajísima y el metro sigue lleno: no tener hijos no arregla el reparto.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "en la CDMX nacen 0.8 hijos por mujer"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y el metro ya va vacío?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "igual de lleno. la ciudad sigue siendo la chamba"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea que nadie echó gasolina y el incendio sigue",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "mucha gente no tiene hijos porque la renta no alcanza"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo también pospondría todo. y vivo en un charco"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no es salvar el planeta. es llegar a fin de mes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -233,122 +350,6 @@
        "quien": "rana",
        "dice": "croac. toma, te presto una mosca",
        "gesto": "salta"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-12-18T05:06:38+00:00",
-   "escenas": [
-    {
-     "idea": "Nadie necesita un poema de madrugada, pero sí necesitamos que necesiten el nuestro.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "oye, ¿alguien necesita un poema a las 4 de la mañana?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "nadie. pero sí necesitamos que lo necesiten"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. suena a trabalenguas con hambre",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es que uno quiere servirle a alguien, aunque sea una vez"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo sirvo: me como las moscas de todos"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "eso también es cuidar. a tu manera"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces te compro uno. no lo necesito, pero tú sí"
-      }
-     ]
-    },
-    {
-     "idea": "Ver Madoka Mágica dos veces, sobrio y no, y salir sin volver del todo en sí.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán vio Madoka Mágica dos veces. una sobrio y otra no"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y cuál estuvo mejor? ¡dime que la segunda!",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "dice que no la veas en 4D"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿por qué? ¿la silla se mueve? ¿te caen moscas?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo con mi vértigo me bajaría en la primera escena"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. tú te bajas hasta de un taburete"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y él salió y no terminó de volver en sí"
-      }
-     ]
-    },
-    {
-     "idea": "Rascar la red de contactos para ver qué amigo aún te recibe, y los amigos como refugio.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "¿a quién le escribirías si no tuvieras a dónde ir?"
-      },
-      {
-       "quien": "rana",
-       "dice": "a ver cuál amigo no he molestado tanto"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "así lo cuenta él. buscando quién aún lo soporta"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo tengo a una jirafa. alta, miedosa, pero ahí está"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿me estás diciendo que soy tu refugio?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "te estoy diciendo que tienes un cuarto libre. croac",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es una página web. no hay cuartos"
       }
      ]
     }
