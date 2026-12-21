@@ -3,6 +3,122 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
+    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
+   },
+   "generado": "2026-12-21T13:39:44+00:00",
+   "escenas": [
+    {
+     "idea": "Gibrán vio Madoka Mágica dos veces: la primera sobrio y la segunda no, y en 4D no la recomienda.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "¿gibrán vio una película dos veces? ¿por qué?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "dice que la primera sobrio. la segunda, no."
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y cuál le gustó más?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no lo dijo. solo avisa que en 4D no."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿en 4D te mojan? yo me apunto.",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "creo que esa no es la parte que importa."
+      },
+      {
+       "quien": "rana",
+       "dice": "ya, ya. pero verla dos veces es mucho amor."
+      }
+     ]
+    },
+    {
+     "idea": "Nadie necesita un poema a las 4 de la mañana, pero necesitamos que alguien necesite el nuestro.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "dice que nadie necesita un poema a las 4 de la mañana."
+      },
+      {
+       "quien": "rana",
+       "dice": "yo a esa hora solo necesito moscas."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "pero sigue: necesitamos «que se nos necesite»."
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. o sea que alguien te diga «ven, escribe»."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "creo que sí. que te necesiten te da lugar."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y si yo te necesito a ti a las 4?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "aquí estoy. con vértigo, pero aquí.",
+       "gesto": "asombro"
+      }
+     ]
+    },
+    {
+     "idea": "Cuando no tienes a dónde ir, rascas en tu red de contactos para ver a qué amigo aún no has molestado demasiado.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "si no tuvieras dónde dormir, ¿a quién le escribes?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "haría una lista. quién no he molestado tanto."
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y quién aún te soporta?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "esa lista es más corta. y me da miedo."
+      },
+      {
+       "quien": "rana",
+       "dice": "a mí me soportas tú, y hablo con la boca llena.",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no es un chiste, rana."
+      },
+      {
+       "quien": "rana",
+       "dice": "lo sé. por eso te lo digo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "No tener hijos no salvará al mundo",
     "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
    },
@@ -230,126 +346,6 @@
       {
        "quien": "jirafa",
        "dice": "empieza por la sopa. luego vemos"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Jaula",
-    "url": "https://narbigcito.substack.com/p/jaula-6fc"
-   },
-   "generado": "2026-12-18T13:32:52+00:00",
-   "escenas": [
-    {
-     "idea": "El amor como jaula frente al amor con la puerta abierta para entrar y salir.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "oye, el ensayo habla de jaulas. yo ya vivo en una",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "dice que el amor puede ser «una prisión voluntaria»"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. nadie me ha pedido matrimonio en mi terrario"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no es lo mismo. tú puedes salir"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿puedo? la tapa pesa bastante",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "él quiere «que mi amor siempre tenga la puerta abierta»",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea mi charco: entra la mosca, sale la mosca",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Las reglas del amor se acuerdan desde el principio y se cambian cuando ambos cambian.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "dice que las reglas se crean entre los dos"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y quién las apunta? yo pierdo hasta mis moscas",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y se cambian cuando ambos cambiemos"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y si uno cambia y la otra no se entera?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces se platica. con calma"
-      },
-      {
-       "quien": "rana",
-       "dice": "tú te quedas callada tres días y le llamas calma",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "estaba pensando, rana",
-       "gesto": "asombro"
-      }
-     ]
-    },
-    {
-     "idea": "El miedo podría venir del amor y heredarse: se ama como a uno le enseñaron.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "¿y si el miedo viene del amor?"
-      },
-      {
-       "quien": "rana",
-       "dice": "no entiendo. el amor es lo bueno"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a mí me dan vértigo las alturas y me gustan las nubes"
-      },
-      {
-       "quien": "rana",
-       "dice": "ah. o sea que se puede querer algo y temblar",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y a veces solo aprendiste a querer así"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces se aprende otra forma. despacito"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. toma, te presto una mosca",
-       "gesto": "salta"
       }
      ]
     }
