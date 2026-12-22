@@ -3,6 +3,126 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Jaula",
+    "url": "https://narbigcito.substack.com/p/jaula-6fc"
+   },
+   "generado": "2026-12-22T13:35:12+00:00",
+   "escenas": [
+    {
+     "idea": "El amor con la puerta abierta, para entrar y para salir, frente al amor como jaula.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "oye, Gibrán quiere un amor con «la puerta abierta»"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "suena bonito. pero nosotras no tenemos puerta"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. tenemos una pestaña",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "si la cierran, no salimos. nos apagamos",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces vivimos en una jaula con wifi",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no lo sé. yo me quedo porque quiero, creo",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo porque aquí pasan moscas. y tú también, claro",
+       "gesto": "salta"
+      }
+     ]
+    },
+    {
+     "idea": "Reglas claras desde el inicio, creadas entre los dos y cambiadas cuando ambos cambien.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "regla uno: todas las moscas son mías",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no. las reglas se hacen entre las dos"
+      },
+      {
+       "quien": "rana",
+       "dice": "está bien. regla uno: las moscas son de las dos"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo no como moscas"
+      },
+      {
+       "quien": "rana",
+       "dice": "¡perfecto! entonces son mías",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "las hojas de arriba son mías, tú no llegas"
+      },
+      {
+       "quien": "rana",
+       "dice": "y si un día me dan ganas de hojas, lo platicamos",
+       "gesto": "voltea"
+      }
+     ]
+    },
+    {
+     "idea": "El miedo que se hereda: quizá amaron desde el miedo porque así les enseñaron.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "mi mamá también tenía vértigo, ¿sabes?"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿una jirafa con vértigo? ¿desde cuándo?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "siempre. me enseñaba a agachar el cuello en cada árbol"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y creías que era para cuidarte?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "era para cuidarme. y también era su miedo"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. entonces el vértigo viene de familia"
+      },
+      {
+       "quien": "rana",
+       "dice": "aquí abajo no hay nada alto. agáchate conmigo un rato"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
     "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
    },
@@ -229,123 +349,6 @@
       {
        "quien": "jirafa",
        "dice": "no es salvar el planeta. es llegar a fin de mes"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Teorías dormidas",
-    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
-   },
-   "generado": "2026-12-19T13:38:43+00:00",
-   "escenas": [
-    {
-     "idea": "Las teorías buenas pueden pasar décadas guardadas en un cajón esperando que alguien las despierte.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "leí que hay teorías dormidas en un cajón"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿dormidas? ¿como yo en la tarde?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no. ideas buenas que nadie usó. por décadas"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. qué desperdicio. es como una mosca sin comer",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "los primeros algoritmos de IA son de los cuarenta",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces alguien tuvo que ir a despertarlas"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "con cuidado. no sabes de qué humor despierten",
-       "gesto": "voltea"
-      }
-     ]
-    },
-    {
-     "idea": "Mucha gente se amontona en lo mismo mientras hay problemas simples abandonados.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "mira, todas las moscas están en la misma lámpara",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y la lámpara de allá está vacía"
-      },
-      {
-       "quien": "rana",
-       "dice": "porque ahí no hay nadie. da miedo"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que todos hacen «lo mismo, amontonados»",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y qué hacemos? ¿me voy sola a la lámpara fea?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "podríamos ir las dos. yo alumbro desde arriba"
-      }
-     ]
-    },
-    {
-     "idea": "Quizá no nos toca resolver el gran problema, sino retomar el trabajo de alguien que no pudo terminarlo.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "¿y si alguien ya hizo casi todo y no pudo terminar?"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿como cuando me dejas la mitad de la mosca?",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no. por su época, por lo que le tocó"
-      },
-      {
-       "quien": "rana",
-       "dice": "ah. entonces uno agarra lo que quedó"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "y lo termina. a lo mejor sí podemos nosotras",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. qué responsabilidad. yo ni termino mi sopa",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "empieza por la sopa. luego vemos"
       }
      ]
     }
