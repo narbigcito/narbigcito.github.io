@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
+    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
+   },
+   "generado": "2026-12-25T13:37:51+00:00",
+   "escenas": [
+    {
+     "idea": "Nadie necesita un poema a las 4 de la mañana, pero sí necesitamos que necesiten el nuestro.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "¿te han escrito un poema a las 4 de la mañana?"
+      },
+      {
+       "quien": "rana",
+       "dice": "me han escrito «oye» a las 4. es peor. croac",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que nadie lo necesita a esa hora"
+      },
+      {
+       "quien": "rana",
+       "dice": "qué alivio, entonces puedo dormir",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "pero dice que necesitamos que necesiten el nuestro"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea que el poema es tocar la puerta de alguien"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "creo que sí. a veces es lo único que tienes"
+      }
+     ]
+    },
+    {
+     "idea": "Cuando todo se cae, repasar la red de amigos buscando a quién no hemos molestado ni ghosteado demasiado.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "¿a quién le escribirías si todo se cae?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "tengo que pensarlo. haría una lista"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿de quién te quiere o de a quién no has molestado?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "de lo segundo. es más corta"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y si ya ghosteaste a todas?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "entonces me quedas tú, aunque te comas el mantel"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo sí contesto. con la boca llena, pero contesto"
+      }
+     ]
+    },
+    {
+     "idea": "Ver Madoka Mágica dos veces, sobrio y no, y salir sin volver del todo a uno mismo, directo al transporte público.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "¡vio la misma serie dos veces! una sobrio y otra no",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y cuál fue la buena?"
+      },
+      {
+       "quien": "rana",
+       "dice": "no dice. pero la 4D no la recomienda"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "me mareo con solo imaginar las butacas moviéndose",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "al salir no se le bajaba el cuadro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "a mí me pasa cuando subo a un tercer piso"
+      },
+      {
+       "quien": "rana",
+       "dice": "y luego se subió al transporte público. inmersión total",
+       "gesto": "rie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "No tener hijos no salvará al mundo",
     "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
    },
@@ -231,126 +348,6 @@
       {
        "quien": "jirafa",
        "dice": "entonces tú llevas la linterna y yo miro desde arriba"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Jaula",
-    "url": "https://narbigcito.substack.com/p/jaula-6fc"
-   },
-   "generado": "2026-12-22T13:35:12+00:00",
-   "escenas": [
-    {
-     "idea": "El amor con la puerta abierta, para entrar y para salir, frente al amor como jaula.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "oye, Gibrán quiere un amor con «la puerta abierta»"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "suena bonito. pero nosotras no tenemos puerta"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. tenemos una pestaña",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "si la cierran, no salimos. nos apagamos",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces vivimos en una jaula con wifi",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no lo sé. yo me quedo porque quiero, creo",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo porque aquí pasan moscas. y tú también, claro",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Reglas claras desde el inicio, creadas entre los dos y cambiadas cuando ambos cambien.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "regla uno: todas las moscas son mías",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no. las reglas se hacen entre las dos"
-      },
-      {
-       "quien": "rana",
-       "dice": "está bien. regla uno: las moscas son de las dos"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo no como moscas"
-      },
-      {
-       "quien": "rana",
-       "dice": "¡perfecto! entonces son mías",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "las hojas de arriba son mías, tú no llegas"
-      },
-      {
-       "quien": "rana",
-       "dice": "y si un día me dan ganas de hojas, lo platicamos",
-       "gesto": "voltea"
-      }
-     ]
-    },
-    {
-     "idea": "El miedo que se hereda: quizá amaron desde el miedo porque así les enseñaron.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "mi mamá también tenía vértigo, ¿sabes?"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿una jirafa con vértigo? ¿desde cuándo?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "siempre. me enseñaba a agachar el cuello en cada árbol"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y creías que era para cuidarte?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "era para cuidarme. y también era su miedo"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. entonces el vértigo viene de familia"
-      },
-      {
-       "quien": "rana",
-       "dice": "aquí abajo no hay nada alto. agáchate conmigo un rato"
       }
      ]
     }
