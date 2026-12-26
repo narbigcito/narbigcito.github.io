@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Jaula",
+    "url": "https://narbigcito.substack.com/p/jaula-6fc"
+   },
+   "generado": "2026-12-26T13:38:56+00:00",
+   "escenas": [
+    {
+     "idea": "El amor como espacio con la puerta abierta, para entrar y para salir, no como jaula.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán quiere un amor con la puerta abierta."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y si se meten moscas? croac. digo, visitas",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "también es para salir, rana."
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. entonces la mosca puede irse. qué triste",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "tú nunca has dejado ir a una."
+      },
+      {
+       "quien": "rana",
+       "dice": "es que ella está feliz dentro de mi boca",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "eso es una jaula."
+      }
+     ]
+    },
+    {
+     "idea": "Reglas claras desde el principio, creadas juntos y cambiadas cuando ambos cambien.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "¿ya viste lo de las reglas del amor?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "se crean juntos, desde el principio."
+      },
+      {
+       "quien": "rana",
+       "dice": "como los términos y condiciones. acepto sin leer",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no. estas se cambian cuando los dos cambien."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y si yo cambio y ahora quiero más moscas?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "lo hablas. con palabras, no con la lengua."
+      },
+      {
+       "quien": "rana",
+       "dice": "¡pero mi lengua es mi mejor argumento!",
+       "gesto": "salta"
+      }
+     ]
+    },
+    {
+     "idea": "El miedo se hereda: quienes nos criaron solo sabían amar desde el miedo.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán cree que sus abuelos amaban con miedo."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿se puede? yo solo le tengo miedo a las cigüeñas."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "yo a las alturas. y soy una jirafa.",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "rana",
+       "dice": "te tocaron el cuello y el miedo juntos."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "a ellos también se lo enseñó alguien antes."
+      },
+      {
+       "quien": "rana",
+       "dice": "entonces es como una receta de familia."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "una que nadie pidió y todos cocinan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
     "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
    },
@@ -228,126 +345,6 @@
       {
        "quien": "jirafa",
        "dice": "nosotras ni renta pagamos"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Teorías dormidas",
-    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
-   },
-   "generado": "2026-12-23T13:40:21+00:00",
-   "escenas": [
-    {
-     "idea": "Hay teorías buenas que quedaron años guardadas en un cajón y alguien puede despertarlas.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "oye, Gibrán dice que hay teorías dormidas en un cajón"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿dormidas? ¿cómo se duerme una teoría?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "como la mosca que guardé y se me olvidó",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no es igual. la mosca se echa a perder"
-      },
-      {
-       "quien": "rana",
-       "dice": "la teoría no huele. por eso nadie la tira, croac"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces alguien la puede encontrar. yo podría",
-       "gesto": "salta"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿tú? si ni te asomas al cajón de arriba",
-       "gesto": "rie"
-      }
-     ]
-    },
-    {
-     "idea": "Mucha gente amontonada en las mismas cosas mientras hay problemas simples abandonados.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "mira, ya hay veinte ranas en el mismo nenúfar",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "todas quieren la misma mosca"
-      },
-      {
-       "quien": "rana",
-       "dice": "es que ahí siempre hay moscas. es lógico"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "el nenúfar de al lado está vacío hace meses"
-      },
-      {
-       "quien": "rana",
-       "dice": "porque ahí no hay nada. ni una mosca",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "o porque nadie fue a ver si había"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. voy yo. si hay, te aviso",
-       "gesto": "salta"
-      }
-     ]
-    },
-    {
-     "idea": "Despertar algo que dormía es un riesgo: puede liberar a un país o a un demonio.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que despertar cosas tiene su riesgo"
-      },
-      {
-       "quien": "rana",
-       "dice": "sí, lo de «liberar a un país o a un demonio»"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no sabes cuál de los dos te va a salir",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo quiero el demonio. seguro trae moscas",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo me quedo con el vértigo de intentarlo"
-      },
-      {
-       "quien": "rana",
-       "dice": "oye, tampoco te voy a dejar sola con eso"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces tú llevas la linterna y yo miro desde arriba"
       }
      ]
     }
