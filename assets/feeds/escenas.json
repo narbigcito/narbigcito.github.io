@@ -3,6 +3,125 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Teorías dormidas",
+    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
+   },
+   "generado": "2026-12-27T13:34:47+00:00",
+   "escenas": [
+    {
+     "idea": "Hay teorías buenas guardadas décadas en un cajón porque no les llegó su momento.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que hay teorías dormidas en un cajón."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿dormidas? ¿como yo a las tres de la tarde?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "ideas de los años cuarenta. nadie las probó."
+      },
+      {
+       "quien": "rana",
+       "dice": "yo tengo una mosca guardada desde hace un mes."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y no te la has comido?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. es que no le ha llegado su momento.",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "eso es casi lo que dice el ensayo."
+      }
+     ]
+    },
+    {
+     "idea": "Mucha gente amontonada en lo mismo mientras hay problemas simples abandonados.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "mira, todas las ranas en el mismo charco otra vez."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "es el charco de moda. todas quieren ahí."
+      },
+      {
+       "quien": "rana",
+       "dice": "y el de allá está vacío. y huele a moscas.",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán diría que es un problema olvidado."
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. entonces me mudo hoy mismo.",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no te mudas por las moscas. es por intentarlo."
+      },
+      {
+       "quien": "rana",
+       "dice": "también por las moscas.",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "Despertar algo dormido tiene riesgo: puede salir bien o salir un demonio.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "dice que puedes «liberar a un país o a un demonio»."
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y si despiertas al demonio?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "por eso me da vértigo. es otra clase de altura."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿más alta que tú? ¿cómo?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "no sabes qué hay abajo. ni qué hay arriba."
+      },
+      {
+       "quien": "rana",
+       "dice": "yo despertaría la teoría y me volvería a dormir.",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "así empiezan los cajones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Jaula",
     "url": "https://narbigcito.substack.com/p/jaula-6fc"
    },
@@ -230,121 +349,6 @@
        "quien": "rana",
        "dice": "y luego se subió al transporte público. inmersión total",
        "gesto": "rie"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "No tener hijos no salvará al mundo",
-    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
-   },
-   "generado": "2026-12-24T13:35:41+00:00",
-   "escenas": [
-    {
-     "idea": "Los más de 8 mil millones cabríamos en una ciudad como Londres: el planeta no está lleno.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "¿sabías que todos cabríamos en Londres?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿todos todos? ¿los ocho mil millones?"
-      },
-      {
-       "quien": "rana",
-       "dice": "apretaditos, seis por metro cuadrado. como en el metro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "qué vértigo. yo sobresaldría de la multitud"
-      },
-      {
-       "quien": "rana",
-       "dice": "serías el faro de Londres, croac",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces el planeta no está lleno"
-      },
-      {
-       "quien": "rana",
-       "dice": "lleno no. mal repartido. y todavía sobran parques"
-      }
-     ]
-    },
-    {
-     "idea": "El 77% de la tierra agrícola es para ganado y da solo el 18% de las calorías.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "dato: el 77% de la tierra agrícola es para ganado"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y qué nos dan a cambio?"
-      },
-      {
-       "quien": "rana",
-       "dice": "el 18% de las calorías. pésimo negocio",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo como hojas. soy parte de la solución"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo solo como moscas. cero hectáreas, croac",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "las moscas no cuentan como dieta"
-      },
-      {
-       "quien": "rana",
-       "dice": "cuentan si tú no me las quitas"
-      }
-     ]
-    },
-    {
-     "idea": "La CDMX ya tiene fecundidad baja y el metro sigue lleno; muchos no tienen hijos porque no les alcanza.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "en la CDMX nacen 0.8 hijos por mujer"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿y ya hay lugar en el metro?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no. sigue igual de lleno"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea que el experimento salió regular"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que mucha gente no es que no quiera"
-      },
-      {
-       "quien": "rana",
-       "dice": "es que la renta está imposible. lo sé, croac"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "nosotras ni renta pagamos"
       }
      ]
     }
