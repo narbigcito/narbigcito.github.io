@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2026-12-28T13:38:29+00:00",
+   "escenas": [
+    {
+     "idea": "Los 8 mil millones cabríamos en Londres; la CDMX se siente llena por densidad, no porque el planeta esté lleno.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "jirafa, dice Gibrán que cabemos todos en Londres",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿todos? ¿los ocho mil millones?"
+      },
+      {
+       "quien": "rana",
+       "dice": "apretaditos, como en el metro. y sobran parques",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "entonces no es que falte lugar"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. es que casi todos nos amontonamos aquí"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "en Baja California Sur te tocan diez canchas"
+      },
+      {
+       "quien": "rana",
+       "dice": "con una cancha yo ya tengo moscas para el año",
+       "gesto": "salta"
+      }
+     ]
+    },
+    {
+     "idea": "Tres cuartas partes de la tierra agrícola van al ganado y dan menos de una quinta parte de las calorías.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "mesero, otra orden de moscas, por favor"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que la tierra de cultivo se va en ganado"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿cuánta?",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "más de tres cuartas partes. y da poca comida"
+      },
+      {
+       "quien": "rana",
+       "dice": "o sea pides diez moscas y te llegan dos",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "menos de una quinta parte de las calorías"
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. entonces es de repartir, no de caber",
+       "gesto": "rie"
+      }
+     ]
+    },
+    {
+     "idea": "La CDMX ya tiene muy pocos hijos por mujer y sigue cara y llena; muchos no los tienen porque no les alcanza.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "si no tener hijos apaga el incendio, ¿por qué huele a humo?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "la CDMX tiene 0.8 hijos por mujer. casi nadie echa gasolina"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y el metro?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "igual de lleno. llega gente de todos lados a trabajar"
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. o sea no era la gasolina nomás"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "muchos no los tienen porque «rentar está imposible»"
+      },
+      {
+       "quien": "rana",
+       "dice": "eso sí me dio tristeza, la verdad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -232,123 +349,6 @@
       {
        "quien": "jirafa",
        "dice": "una que nadie pidió y todos cocinan."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-12-25T13:37:51+00:00",
-   "escenas": [
-    {
-     "idea": "Nadie necesita un poema a las 4 de la mañana, pero sí necesitamos que necesiten el nuestro.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "¿te han escrito un poema a las 4 de la mañana?"
-      },
-      {
-       "quien": "rana",
-       "dice": "me han escrito «oye» a las 4. es peor. croac",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que nadie lo necesita a esa hora"
-      },
-      {
-       "quien": "rana",
-       "dice": "qué alivio, entonces puedo dormir",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "pero dice que necesitamos que necesiten el nuestro"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea que el poema es tocar la puerta de alguien"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "creo que sí. a veces es lo único que tienes"
-      }
-     ]
-    },
-    {
-     "idea": "Cuando todo se cae, repasar la red de amigos buscando a quién no hemos molestado ni ghosteado demasiado.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "¿a quién le escribirías si todo se cae?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "tengo que pensarlo. haría una lista"
-      },
-      {
-       "quien": "rana",
-       "dice": "¿de quién te quiere o de a quién no has molestado?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "de lo segundo. es más corta"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. ¿y si ya ghosteaste a todas?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "entonces me quedas tú, aunque te comas el mantel"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo sí contesto. con la boca llena, pero contesto"
-      }
-     ]
-    },
-    {
-     "idea": "Ver Madoka Mágica dos veces, sobrio y no, y salir sin volver del todo a uno mismo, directo al transporte público.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "¡vio la misma serie dos veces! una sobrio y otra no",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y cuál fue la buena?"
-      },
-      {
-       "quien": "rana",
-       "dice": "no dice. pero la 4D no la recomienda"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "me mareo con solo imaginar las butacas moviéndose",
-       "gesto": "voltea"
-      },
-      {
-       "quien": "rana",
-       "dice": "al salir no se le bajaba el cuadro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "a mí me pasa cuando subo a un tercer piso"
-      },
-      {
-       "quien": "rana",
-       "dice": "y luego se subió al transporte público. inmersión total",
-       "gesto": "rie"
       }
      ]
     }
