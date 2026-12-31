@@ -3,6 +3,119 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "Jaula",
+    "url": "https://narbigcito.substack.com/p/jaula-6fc"
+   },
+   "generado": "2026-12-31T13:30:37+00:00",
+   "escenas": [
+    {
+     "idea": "El amor con la puerta abierta para entrar y para salir, contra el amor como jaula.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "gibrán quiere un amor con la puerta abierta."
+      },
+      {
+       "quien": "rana",
+       "dice": "croac. ¿y si se le meten las moscas?",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "para entrar y para salir, rana."
+      },
+      {
+       "quien": "rana",
+       "dice": "yo a las moscas nomás las dejo entrar.",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "eso es una jaula con lengua."
+      },
+      {
+       "quien": "rana",
+       "dice": "...oye, eso me dolió tantito.",
+       "gesto": "voltea"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "si quieres, puedes irte. y puedes volver."
+      }
+     ]
+    },
+    {
+     "idea": "La promesa de que una persona eclipsaría todo deseo por cualquier otra.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "¿a ti te prometieron un alma gemela?"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "una que me borraría las ganas de ver a otros."
+      },
+      {
+       "quien": "rana",
+       "dice": "¿como una mosca tan rica que ya no quieres más?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "así. y ella sentiría igual. y el universo ayudaría."
+      },
+      {
+       "quien": "rana",
+       "dice": "el universo no puede ni cargar bien esta página.",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dejó de creerle. lee por qué. no es chiste."
+      },
+      {
+       "quien": "rana",
+       "dice": "va. ahí no hago croac."
+      }
+     ]
+    },
+    {
+     "idea": "El miedo como algo que viene del amor y se hereda entre generaciones.",
+     "lugar": "fogata",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "¿puede el amor dar miedo?"
+      },
+      {
+       "quien": "rana",
+       "dice": "a ti te da miedo un banquito.",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "hablo de miedo que se hereda. de abuelos a mamá."
+      },
+      {
+       "quien": "rana",
+       "dice": "ah. de ese que uno ni pidió."
+      },
+      {
+       "quien": "jirafa",
+       "dice": "y que a veces uno repite sin querer."
+      },
+      {
+       "quien": "rana",
+       "dice": "ven más cerquita del fuego. sin encerrarte, eh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
     "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
    },
@@ -230,125 +343,6 @@
       {
        "quien": "rana",
        "dice": "eso sí me dio tristeza, la verdad"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Teorías dormidas",
-    "url": "https://narbigcito.substack.com/p/teorias-dormidas"
-   },
-   "generado": "2026-12-27T13:34:47+00:00",
-   "escenas": [
-    {
-     "idea": "Hay teorías buenas guardadas décadas en un cajón porque no les llegó su momento.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "gibrán dice que hay teorías dormidas en un cajón."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿dormidas? ¿como yo a las tres de la tarde?",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "ideas de los años cuarenta. nadie las probó."
-      },
-      {
-       "quien": "rana",
-       "dice": "yo tengo una mosca guardada desde hace un mes."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y no te la has comido?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. es que no le ha llegado su momento.",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "eso es casi lo que dice el ensayo."
-      }
-     ]
-    },
-    {
-     "idea": "Mucha gente amontonada en lo mismo mientras hay problemas simples abandonados.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "mira, todas las ranas en el mismo charco otra vez."
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es el charco de moda. todas quieren ahí."
-      },
-      {
-       "quien": "rana",
-       "dice": "y el de allá está vacío. y huele a moscas.",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "gibrán diría que es un problema olvidado."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. entonces me mudo hoy mismo.",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no te mudas por las moscas. es por intentarlo."
-      },
-      {
-       "quien": "rana",
-       "dice": "también por las moscas.",
-       "gesto": "rie"
-      }
-     ]
-    },
-    {
-     "idea": "Despertar algo dormido tiene riesgo: puede salir bien o salir un demonio.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "dice que puedes «liberar a un país o a un demonio»."
-      },
-      {
-       "quien": "rana",
-       "dice": "croac. ¿y si despiertas al demonio?",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "por eso me da vértigo. es otra clase de altura."
-      },
-      {
-       "quien": "rana",
-       "dice": "¿más alta que tú? ¿cómo?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no sabes qué hay abajo. ni qué hay arriba."
-      },
-      {
-       "quien": "rana",
-       "dice": "yo despertaría la teoría y me volvería a dormir.",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "así empiezan los cajones."
       }
      ]
     }
