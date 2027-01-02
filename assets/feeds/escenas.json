@@ -3,6 +3,123 @@
  "lotes": [
   {
    "ensayo": {
+    "titulo": "No tener hijos no salvará al mundo",
+    "url": "https://narbigcito.substack.com/p/no-tener-hijos-no-salvara-al-mundo"
+   },
+   "generado": "2027-01-02T13:36:54+00:00",
+   "escenas": [
+    {
+     "idea": "Presumir que no tener hijos ayuda al mundo es como no echarle gasolina a un incendio.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "hoy ayudé a la humanidad, croac"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿qué hiciste?"
+      },
+      {
+       "quien": "rana",
+       "dice": "no le eché gasolina a ningún incendio",
+       "gesto": "salta"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y el incendio?"
+      },
+      {
+       "quien": "rana",
+       "dice": "ahí sigue. pero sin mi gasolina",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán pide que todavía no lo funen"
+      },
+      {
+       "quien": "rana",
+       "dice": "yo solo le pido una cubeta con agua"
+      }
+     ]
+    },
+    {
+     "idea": "Comida no falta, falta repartirla: un tercio termina en la basura.",
+     "lugar": "mesa",
+     "pasos": [
+      {
+       "quien": "jirafa",
+       "dice": "un tercio de la comida acaba en la basura"
+      },
+      {
+       "quien": "rana",
+       "dice": "¿y las moscas de la basura cuentan como cena?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "para ti, sí. hay gente que pasa días sin comer"
+      },
+      {
+       "quien": "rana",
+       "dice": "ay. entonces no es que falte"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gibrán dice que falta «repartirla»"
+      },
+      {
+       "quien": "rana",
+       "dice": "te doy la mitad de mi mosca"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "gracias. la voy a repartir lejos de mí",
+       "gesto": "voltea"
+      }
+     ]
+    },
+    {
+     "idea": "La CDMX ya tiene muy pocos hijos por mujer y el metro sigue lleno.",
+     "lugar": "suelo",
+     "pasos": [
+      {
+       "quien": "rana",
+       "dice": "en la CDMX ya casi no nacen bebés"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "entonces ya cabemos en el metro"
+      },
+      {
+       "quien": "rana",
+       "dice": "nel. sigue igual de lleno, croac",
+       "gesto": "rie"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "¿y los bebés que no llegaron?",
+       "gesto": "asombro"
+      },
+      {
+       "quien": "rana",
+       "dice": "no iban a ir al trabajo a las siete, jirafa"
+      },
+      {
+       "quien": "jirafa",
+       "dice": "algún día sí. y alguien tiene que cuidar abuelos"
+      },
+      {
+       "quien": "rana",
+       "dice": "uy. eso ya no me dio risa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ensayo": {
     "titulo": "Teorías dormidas",
     "url": "https://narbigcito.substack.com/p/teorias-dormidas"
    },
@@ -227,123 +344,6 @@
       {
        "quien": "rana",
        "dice": "ven más cerquita del fuego. sin encerrarte, eh."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "ensayo": {
-    "titulo": "Nadie necesita un poema a las 4:12 de la madrugada",
-    "url": "https://narbigcito.substack.com/p/nadie-necesita-un-poema-a-las-412"
-   },
-   "generado": "2026-12-30T05:09:55+00:00",
-   "escenas": [
-    {
-     "idea": "Ver Madoka Mágica dos veces, una sobrio y otra no, y no recomendar el 4D.",
-     "lugar": "suelo",
-     "pasos": [
-      {
-       "quien": "rana",
-       "dice": "se vio Madoka dos veces. una sobrio y otra no",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "¿y por qué dos veces?"
-      },
-      {
-       "quien": "rana",
-       "dice": "para la experiencia completa, croac"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "también dice que el 4D no lo recomienda"
-      },
-      {
-       "quien": "rana",
-       "dice": "te mueven la silla y te echan agua en la cara",
-       "gesto": "salta"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "yo me mareo hasta en el primer piso",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "rana",
-       "dice": "con una bruja y la silla sacudiéndote, ni modo"
-      }
-     ]
-    },
-    {
-     "idea": "Repasar la red de amigos para ver a quién no se ha molestado tanto, y agradecer a quienes son refugio.",
-     "lugar": "mesa",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "dice que busca al amigo menos molestado"
-      },
-      {
-       "quien": "rana",
-       "dice": "o sea una lista de amigos por desgaste"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "no lo digas así. da tristeza"
-      },
-      {
-       "quien": "rana",
-       "dice": "perdón. ¿y yo en qué lugar de la lista voy?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "eres de las que contestan a esa hora"
-      },
-      {
-       "quien": "rana",
-       "dice": "si hay moscas, contesto. si no, también",
-       "gesto": "rie"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "él lo agradece. yo también, por si acaso"
-      }
-     ]
-    },
-    {
-     "idea": "Nadie necesita un poema a las 4 de la mañana, pero sí necesitamos que alguien nos necesite.",
-     "lugar": "fogata",
-     "pasos": [
-      {
-       "quien": "jirafa",
-       "dice": "dice que necesitamos «que se nos necesite»"
-      },
-      {
-       "quien": "rana",
-       "dice": "yo a las 4 solo necesito una mosca"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "pero compra el poema para que otro se sienta útil"
-      },
-      {
-       "quien": "rana",
-       "dice": "ah. o sea que el poema es pretexto",
-       "gesto": "asombro"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "es una puerta. alguien toca y tú abres"
-      },
-      {
-       "quien": "rana",
-       "dice": "entonces te compro uno. ¿cuánto cuesta?"
-      },
-      {
-       "quien": "jirafa",
-       "dice": "te lo regalo. pero no me veas mientras lo leo",
-       "gesto": "voltea"
       }
      ]
     }
